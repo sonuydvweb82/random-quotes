@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>QuoteBox 💬</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;1,400&family=DM+Sans:wght@400;500&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+  <div class="glow-blob one"></div>
+  <div class="glow-blob two"></div>
+
+  <div class="wrapper">
+    <header>
+      <h1>Quote<span>Box</span> 💬</h1>
+      <p>Click the button and get inspired ✨</p>
+    </header>
+
+    
+    <div class="filters">
+      <button class="chip active" onclick="setCategory('all', this)">All</button>
+      <button class="chip" onclick="setCategory('motivation', this)">💪 Motivation</button>
+      <button class="chip" onclick="setCategory('life', this)">🌿 Life</button>
+      <button class="chip" onclick="setCategory('wisdom', this)">🧠 Wisdom</button>
+      <button class="chip" onclick="setCategory('funny', this)">😂 Funny</button>
+    </div>
+
+    <div class="quote-card">
+      <span class="big-quote">"</span>
+      <p id="quote-text">Press the button below to get your first quote!</p>
+      <p id="quote-author">— QuoteBox</p>
+      <span class="category-badge" id="quote-cat">All</span>
+      <p class="quote-count" id="quote-count">50 quotes loaded</p>
+    </div>
+
+    <div class="controls">
+      <button class="btn btn-primary" onclick="newQuote()">✨ New Quote</button>
+      <button class="btn btn-copy" onclick="copyQuote()">📋 Copy</button>
+      <button class="btn btn-secondary" onclick="shareQuote()">🔗 Share</button>
+    </div>
+  </div>
+
+  <div class="copied-toast" id="toast">✅ Copied to clipboard!</div>
+
+  <footer>Made with ❤️ | 1st Year Project by SONU</footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
